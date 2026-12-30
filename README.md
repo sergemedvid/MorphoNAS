@@ -102,3 +102,7 @@ If you use this repository or build upon MorphoNAS, please cite the preprint:
 ### Contact and issues
 
 For questions, bug reports, or feature requests, please open an issue in this repository. For paper-related inquiries, refer to the contact information on the preprint page: [arXiv:2507.13785v1](https://arxiv.org/abs/2507.13785v1).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
